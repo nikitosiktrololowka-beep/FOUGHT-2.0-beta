@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FOUGHT 2.0 beta — лаунчер для Android</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:#000;line-height:1.55;overflow-x:hidden}
+.nav{position:fixed;inset:0 0 auto;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:12px 5vw;background:rgba(0,0,0,.82);backdrop-filter:blur(12px);color:#fff}
+.logo{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:2px}.mark{width:36px;height:36px;border:2px solid #fff;border-radius:9px;display:grid;place-items:center;font-size:16px;font-weight:900}
+.nav nav{display:flex;align-items:center;gap:24px}.nav a{color:#fff;text-decoration:none;font-size:14px;opacity:.75}.nav a:hover{opacity:1}.pill{background:#fff!important;color:#000!important;padding:10px 20px;border-radius:40px;font-weight:700;opacity:1!important}
+.video-hero{background:#000;padding:78px 0 0;color:#fff}.top-video{width:100%;display:block;aspect-ratio:16/9;max-height:78vh;object-fit:cover;background:#000}
+.hero-copy{padding:62px 5vw 82px;text-align:center;background:#000;position:relative}.hero-copy:after{content:"";position:absolute;left:10%;right:10%;bottom:0;height:1px;background:linear-gradient(90deg,transparent,#555,transparent)}
+.kicker{font-size:12px;letter-spacing:4px;text-transform:uppercase;color:#777;margin-bottom:14px}.hero-copy h1{font-size:clamp(50px,9vw,104px);line-height:1;letter-spacing:7px;margin-bottom:16px}.hero-copy p{max-width:720px;margin:0 auto 28px;color:#aaa;font-size:clamp(16px,2vw,22px)}
+.btn{display:inline-block;background:#fff;color:#000;text-decoration:none;font-weight:800;font-size:18px;padding:17px 38px;border-radius:50px;border:2px solid #fff;transition:.2s}.btn:hover{background:#000;color:#fff}.btn.dark{background:#000;color:#fff;border-color:#000}.btn.dark:hover{background:#fff;color:#000}
+section{padding:86px 5vw}.wrap{max-width:1120px;margin:0 auto}h2{font-size:clamp(34px,5vw,56px);line-height:1.08;letter-spacing:.5px;margin-bottom:18px}.lead{font-size:18px;color:#444;max-width:820px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}.card{border:2px solid #000;border-radius:22px;padding:24px;transition:.25s}.card:hover{transform:translateY(-5px);box-shadow:8px 8px 0 #000}.n{font-size:12px;color:#777;letter-spacing:2px;margin-bottom:12px}.card h3{font-size:20px;margin-bottom:7px}.card p{font-size:15px;color:#444}
+.dark{background:#000;color:#fff}.dark .lead{color:#bbb}.dark .kicker{color:#999}.rows{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:34px}.row{border:1px solid #2e2e2e;border-radius:18px;padding:22px}.row b{display:block;font-size:20px;margin-bottom:6px}.row span{font-size:15px;color:#aaa}
+.specs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}.spec{border:1px solid #333;border-radius:16px;padding:18px;text-align:center}.spec b{font-size:28px;display:block}.spec span{font-size:12px;color:#999}
+.dl{background:#f2f2f2;text-align:center}.box{max-width:760px;margin:0 auto;border:2px solid #000;border-radius:28px;padding:44px 24px;background:#fff;box-shadow:10px 10px 0 #000}.box p{color:#555;margin-bottom:24px}.meta{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-top:18px;font-size:13px;color:#666}
+footer{background:#000;color:#777;text-align:center;padding:26px;font-size:13px}.reveal{opacity:0;transform:translateY(24px);transition:.7s}.reveal.in{opacity:1;transform:none}
+@media(max-width:800px){.cards,.rows{grid-template-columns:1fr}.specs{grid-template-columns:repeat(2,1fr)}.nav nav a:not(.pill){display:none}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="logo"><span class="mark">VI</span> FOUGHT</div><nav><a href="#about">О лаунчере</a><a href="#features">Возможности</a><a href="#download" class="pill">Скачать</a></nav></header>
+
+<div class="video-hero">
+  <video class="top-video" controls autoplay muted loop playsinline preload="metadata"><source src="fought-ad-16x9.mp4" type="video/mp4"></video>
+</div>
+
+<section class="hero-copy">
+  <div class="kicker">Версия 2.0 beta</div>
+  <h1>FOUGHT</h1>
+  <p>Чёрно-белый лаунчер для Android: три эмулятора, защита от перегрева 38°C, компиляция шейдеров и запуск игры через Winlator + VODKA из выбранной папки.</p>
+  <a class="btn" href="#download">Скачать лаунчер</a>
+</section>
+
+<section id="about"><div class="wrap reveal">
+  <div class="kicker">О проекте</div><h2>Всё главное — на одном экране</h2>
+  <p class="lead">FOUGHT убирает лишнее: обновления, последний запуск, выбранная игра и крупная кнопка Play. Интерфейс полностью чёрно-белый, а три эмулятора — Xbox Series S, Xbox X и PS5 Pro — всегда под рукой.</p>
+  <div class="cards">
+    <div class="card"><div class="n">01 / ГЛАВНАЯ</div><h3>Обновления и Play</h3><p>Последний запуск, статус игры и большая кнопка запуска на главном экране.</p></div>
+    <div class="card"><div class="n">02 / ЭМУЛЯТОРЫ</div><h3>Три эмулятора</h3><p>Xbox Series S, Xbox X и PS5 Pro с отдельными настройками графики и запуска.</p></div>
+    <div class="card"><div class="n">03 / ЗАЩИТА</div><h3>38°C</h3><p>При нагреве телефона приложение автоматически закрывается, чтобы не перегревать устройство.</p></div>
+  </div>
+</div></section>
+
+<section class="dark" id="features"><div class="wrap reveal">
+  <div class="kicker">Возможности FOUGHT 2.0 beta</div><h2>Готово к запуску ваших игр</h2>
+  <div class="rows">
+    <div class="row"><b>Выбор папки с игрой</b><span>Указываете папку — лаунчер сам находит исполняемый файл, а не просит выбирать его вручную.</span></div>
+    <div class="row"><b>Winlator + VODKA</b><span>Подготовка VODKA, bat-профиль и запуск через установленный Winlator. Игровые файлы не скачиваются из интернета — используются ваши.</span></div>
+    <div class="row"><b>Шейдеры и настройки</b><span>Компиляция шейдеров, разрешение, FPS, драйвер, DirectX-обёртка, Box64 и апскейлер для каждого эмулятора.</span></div>
+    <div class="row"><b>Без доступа ко всем файлам</b><span>Загрузка VODKA в память приложения — не требуется разрешение на управление всеми файлами Android.</span></div>
+  </div>
+  <div class="specs"><div class="spec"><b>2.0</b><span>beta</span></div><div class="spec"><b>38°C</b><span>защита</span></div><div class="spec"><b>3</b><span>эмулятора</span></div><div class="spec"><b>16:9</b><span>реклама</span></div></div>
+</div></section>
+
+<section id="downloads"><div class="wrap reveal">
+  <div class="kicker">Загрузки</div>
+  <h2>Скачать лаунчер и компоненты</h2>
+  <p class="lead">Наш APK можно скачать напрямую. Winlator и VODKA — по официальным ссылкам на GitHub. Exe-файлы игры не распространяются: лаунчер использует вашу собственную папку с GTA 6.</p>
+  <div class="cards">
+    <div class="card"><div class="n">01 / НАШ ЛАУНЧЕР</div><h3>FOUGHT 2.0 beta APK</h3><p>Установочный файл лаунчера для Android.</p><a class="btn dark" href="FOUGHT-2.0-beta.apk" download>Скачать APK</a></div>
+    <div class="card"><div class="n">02 / WInLATOR</div><h3>Winlator</h3><p>Официальный проект Winlator на GitHub. Скачайте APK из раздела Releases.</p><a class="btn" href="https://github.com/brunodev85/winlator/releases" target="_blank" rel="noopener">Открыть GitHub</a></div>
+    <div class="card"><div class="n">03 / VODKA</div><h3>VODKA для Winlator</h3><p>Официальный выпуск VODKA и наш подготовленный архив для Windows-совместимого запуска.</p><a class="btn" href="VODKA-Winlator-patched.zip" download>Скачать VODKA.zip</a><p style="margin-top:12px"><a href="https://github.com/skuza-oss/vodka" target="_blank" rel="noopener">Официальный проект VODKA на GitHub</a></p></div>
+  </div>
+  <div class="card" style="margin-top:16px"><div class="n">04 / EXE ИГРЫ</div><h3>Где взять exe GTA 6</h3><p>На сайте exe игры не размещается. Лаунчер не скачивает игру из интернета: он берёт уже имеющиеся у вас файлы GTA 6 — выберите папку с игрой в лаунчере, и он подготовит запуск через Winlator + VODKA.</p></div>
+</div></section>
+
+<section class="dl" id="download"><div class="wrap reveal"><div class="box">
+  <div class="kicker">Скачать</div><h2>FOUGHT 2.0 beta APK</h2>
+  <p>APK лаунчера для Android. Установите файл, выберите папку с вашей игрой и запускайте через Winlator/VODKA.</p>
+  <a class="btn dark" href="FOUGHT-2.0-beta.apk" download>Скачать лаунчер</a>
+  <div class="meta"><span>APK</span><span>Android</span><span>Версия 2.0 beta</span><span>~164 КБ</span></div>
+</div></div></section>
+
+<footer>FOUGHT 2.0 beta · Чёрно-белый лаунчер для Android</footer>
+<script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.1});document.querySelectorAll('.reveal').forEach(x=>io.observe(x));</script>
+</body>
+</html>
